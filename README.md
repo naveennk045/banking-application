@@ -4,6 +4,35 @@ Welcome to the Simple Banking Application! This is a beginner-friendly Java proj
 
 ## 🚀 Features
 
+
+```aiignore
+
+.
+├── Main.java
+├── models
+│   ├── Account.java
+│   ├── enums
+│   │   ├── AccountType.java
+│   │   └── UserRole.java
+│   └── User.java
+├── repository
+│   ├── AccountRepository.java
+│   ├── DataBase.java
+│   ├── InMemoryAccountRepository.java
+│   ├── InMemoryUserRepository.java
+│   └── UserRepository.java
+├── service
+│   ├── AccountServiceImpl.java
+│   ├── AccountService.java
+│   ├── AuthServiceImpl.java
+│   ├── AuthService.java
+│   ├── BasicUserService.java
+│   └── UserService.java
+└── view
+    └── ConsoleUI.java
+
+```
+
 ### For Administrators
 *   **Manage Users**: Create, view, update, and delete users.
 *   **Manage Accounts**: Create accounts for specific users and delete them if needed.
@@ -50,3 +79,5 @@ To start managing the system, use the built-in Admin account:
 *   `src/view`: The interface you see in the terminal.
 
 Enjoy banking! 🏦
+
+
